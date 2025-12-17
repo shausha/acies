@@ -1,0 +1,28 @@
+combine skuid & profileid
+
+------------------------------------------------
+Any questions on the Data / Context: Sundar
+Any questions on the execution: Mentors
+------------------------------------------------
+1. How will you execute the task. Write the steps undertaken before execution
+2. How will you validate the results obtained
+------------------------------------------------
+List of Questions
+0. How will you filter for the specific product group assigned to you.
+1. How many columns does each data have
+2. How many rows does each data have
+3. What is the unique identifier in the dataset
+4. What is the level of the data
+5. How many 'period' of data is present in your data
+6. What are the various inter-related variables in the data? How are they related?
+7. Calculate the different Measures of Central Tendency, Measures of Dispersion
+8. How many different SKUs are there in the portfolio assigned to you
+9. What are the top selling SKUs in the portfolio assigned to you
+10. What is the total # of customers purchasing the products in the portfolio assigned to you
+
+11. What is the relationship between the different numeric variables in the data? How does the relationship vary by product hierarchy?
+12. What are the different patterns you observe in the data? How do they vary by different dimensions
+13. Analyze price and promotion variation and provide your inference 
+14. What are the different derived variables you can create from the data. Elaborate with reasons on how you think it will be useful for the business
+
+16. Additional questions will be provided based on the progress made on the above

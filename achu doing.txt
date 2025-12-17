@@ -1,0 +1,33 @@
+kedro
+virtual environment
+from scratch structure, understand code of writing, 
+propensity problem statement
+     - align with client 
+experiment tracking
+ML flow
+  - modularised integration
+ data drift 
+  - how to tack the drift 
+  - checkpoint
+gain analysis
+decile analysis
+
+
+Pratik
+data bricks
+Microsoft fabrics
+oracle
+snowflake
+sage maker
+IBM Watson studio
+ml pipeline- kedro
+consumption of the model
+
+
+
+
+enhancement in the tool
+- functionality
+-bugs
+- issues at gihub
+

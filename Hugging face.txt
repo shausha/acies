@@ -1,0 +1,37 @@
+Hugging face:
+Social media for AI engineers.
+2016 started - firstly chatbot.
+for building ai application all tools in hugging face
+
+imp to know
+Models
+dataset
+spaces
+post
+
+
+models:
+what are all the trained model uploaded by ai engineers     
+     -NLP -Text classification, sentiment analysis 
+     -CV
+
+inference api-before using model in software its an testing platform
+
+
+Transformers- library , can be installed in code
+            - can use all models in HF in coding
+
+Datasets:
+used for training the model 
+has numerous datasets 
+
+
+
+Spaces:
+- applications created by community members
+- everything based on cloud
+
+
+post:
+- community post
+- social media
